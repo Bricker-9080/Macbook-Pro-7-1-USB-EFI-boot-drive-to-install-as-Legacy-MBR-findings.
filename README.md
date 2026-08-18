@@ -13,8 +13,9 @@ Installation of Windows CSM/MBR to avoid black screen after drivers install
 
 Basically with this method we will be using a Windows PE environment to allow us to use WinNTSetup to use a install.esd or .win file. To install windows as MBR while booted into EFI mode. For some reason macs only see EFI/UEFI while booted into usb unlike older pcs, that can do both.
 
-What you need to do is boot into a Windows PE environment with WinNTSetup on it. If you need one, ireccomend searh the web for it, since i have a good version but it's in russian, if that is not a problem for you here is a Magnet Link:
-magnet:?xt=urn:btih:d9271d73e076699264e0db12ad41dae2d15764ca&dn=Windows%2010%20PE%2019045.6456%20Compact%20%5B02.07.2026%5D.iso&xl=830654464&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet
+What you need to do is boot into a Windows PE environment with WinNTSetup on it.
+If you need one, i reccomend searhing the web for it, since i have a good version but it's in russian, if that is not a problem for you here is a Magnet Link:
+<code>magnet:?xt=urn:btih:d9271d73e076699264e0db12ad41dae2d15764ca&dn=Windows%2010%20PE%2019045.6456%20Compact%20%5B02.07.2026%5D.iso&xl=830654464&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet</code>
 
 ​
 
@@ -113,15 +114,21 @@ Once that done you can power on the Mac and hold the alt/option key and select w
 NVIDIA 321 drivers
 https://www.nvidia.com/download/driverResults.aspx/71706/en-us
 
-BOOTCAMP DRIVERS 4.0.433
+BOOTCAMP DRIVERS 4.0.433 (Setup shuld be started with Windows 7 cmompatability enabled)
 https://drive.google.com/file/d/1hkVkGNo4q-viL-7FZu_ptLuBHHKP4EE1/view
+
+There is also unofficial Bettercamp on the GitHub: https://github.com/vinaypundith/bettercamp  Heare you can find better drivers. Especialy MacHALDriver.sys that is knowwn to cause BSOD with the WDF_VIOLATION code
+
+
 
 Images of successful boot and windows running completely fine with little to no issues. Despite apple saying this machine is unsupported for windows 10 bootcamp
 
-**Links for help or questions 
+**Links for help or questions left by the original creator
 **
-**DO NOT WORK**
+
 https://linktr.ee/Howeitworks
+
+**DO NOT WORK**
 
 https://www.howeitworks.com/direction
 
