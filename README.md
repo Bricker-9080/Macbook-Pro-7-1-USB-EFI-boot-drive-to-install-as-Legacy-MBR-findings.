@@ -117,11 +117,11 @@ https://www.nvidia.com/download/driverResults.aspx/71706/en-us
 BOOTCAMP DRIVERS 4.0.433 (Setup shuld be started with Windows 7 cmompatability enabled)
 https://drive.google.com/file/d/1hkVkGNo4q-viL-7FZu_ptLuBHHKP4EE1/view
 
-There is also unofficial Bettercamp on the GitHub: https://github.com/vinaypundith/bettercamp  Heare you can find better drivers. Especialy MacHALDriver.sys that is knowwn to cause BSOD with the WDF_VIOLATION code
+There is also unofficial Bettercamp on the GitHub: https://github.com/vinaypundith/bettercamp  Heare you can find better drivers. Especialy MacHALDriver.sys that is known to cause BSOD with the WDF_VIOLATION code
 
 
 
-Images of successful boot and windows running completely fine with little to no issues. Despite apple saying this machine is unsupported for windows 10 bootcamp
+We see a boot and windows running completely fine with little to no issues. Despite apple saying this machine is unsupported for windows 10 bootcamp
 
 **Links for help or questions left by the original creator
 **
