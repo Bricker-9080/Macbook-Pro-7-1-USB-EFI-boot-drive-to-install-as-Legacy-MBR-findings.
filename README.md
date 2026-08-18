@@ -1,7 +1,7 @@
 # Macbook-Unsupported-Windows
 This repositiory will be mainly for people wanting to run windows on a unsupported mac. Mainly the MacBookPro 7,1 (AKA 13" mid 2010)
 
-This is not so much a beter version of guide by Bricker-9080, of witch this is fork, as much as it is my guide over it . Since in the original guide looks like it was passed through google translate, now it's just my lacking knowlege of english ;). Also original guide heavely depends youtube vidio that no longer exists. I filled in the missing info with the way i installed Windows 10 on my Mac.
+This is not so much a beter version of guide by Bricker-9080, of witch this is fork, as much as it is my guide over it . Since in the original guide looks like it was passed through google translate. Now it's just my lacking knowlege of english ;). Also original guide heavely depends youtube vidio that no longer exists. I filled in the missing info with the way i installed Windows 10 on my Mac.
 
 
 
