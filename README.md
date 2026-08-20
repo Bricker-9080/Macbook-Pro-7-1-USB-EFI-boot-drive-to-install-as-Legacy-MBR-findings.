@@ -110,8 +110,11 @@ And press OK
 Once that done you can power on the Mac and hold the alt/option key and select windows this should take about 30 seconds to load windows start up if your using a MacBook Pro 7,1 use nvidia 321 drivers others seems to have issues. Also use bootcamp 4.0.4033 this version should work just fine for Nvidia 320m and 9400m models of macs. After installing bootcamp drivers you should update Nvidia drivers to 321 if using a 320 Nvidia gpu. Hope you enjoyed this guide and windows. Let me know if I forgot anything or you have questions.
 
 
-I reccomend yousing good tool called brigadir that will install Boot Camp packeges on it's own, just connect your mac to internet via LAN for good speed https://github.com/timsutton/brigadier
+**I reccomend yousing good tool called brigadir that will install Boot Camp packeges on it's own, just connect your mac to internet via LAN for good speed https://github.com/timsutton/brigadier**
 
+**If you have a black screen after installin drivers, try swichin automatic brightnes adjusment off in display settings**
+
+**Useful drivers links**
 
 NVIDIA 321 drivers
 https://www.nvidia.com/download/driverResults.aspx/71706/en-us
