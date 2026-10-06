@@ -72,18 +72,18 @@ This will coonvert yor drive into MBR, it will wipe all files on it, beware of t
 
 next up:
 
-<pre><code>*list partition* </code></pre>
+<pre><code>list partition </code></pre>
 
 return shuld be:
-<pre><code>*There are no partitions on this disk*</code></pre>
+<pre><code>There are no partitions on this disk</code></pre>
 
 and create Boot partition with:
-<pre><code>*create partition primary size=300*
-*format fs=ntfs quick  assign letter=F label="BOOT" active*</code></pre>
+<pre><code>create partition primary size=300
+format fs=ntfs quick  assign letter=F label="BOOT" active</code></pre>
 
 And main parititom 
-<pre><code>*create partition primary*
-*format fs=ntfs quick  assign letter=C*
+<pre><code>create partition primary
+format fs=ntfs quick  assign letter=C
 </code></pre>
 
 **The worst part is over now**
